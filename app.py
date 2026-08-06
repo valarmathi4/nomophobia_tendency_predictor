@@ -66,7 +66,7 @@ st.sidebar.markdown(
     "**Project:** Early Detection of Nomophobia Tendencies from Smartphone "
     "Usage Patterns — A Comparative Evaluation of ML and DL Models"
 )
-st.sidebar.markdown("[View source on GitHub](#)")
+st.sidebar.markdown("[View source on GitHub](https://github.com/valarmathi4/nomophobia_tendency_predictor)")
 
 if bundle is None:
     st.sidebar.warning(
